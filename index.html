@@ -1,0 +1,36 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pedagang Smart</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="login" id="loginPage">
+    <h1>SILAK TAME</h1>
+    <p>Selamat Datang di Pedagang Smart</p>
+
+    <input type="text" id="username" placeholder="Masukkan Username">
+    <input type="password" id="password" placeholder="Masukkan Password">
+
+    <button class="masuk" onclick="login()">MASUK</button>
+</div>
+
+<div class="dashboard" id="dashboard" style="display:none;">
+    <h1>PEDAGANG SMART</h1>
+    <h2>Daftar Tugas Pedagang</h2>
+
+    <input type="text" id="tugas" placeholder="Masukkan tugas baru">
+    <button onclick="tambahTugas()">Tambah Tugas</button>
+
+    <ul id="daftarTugas"></ul>
+
+    <button onclick="logout()">Keluar</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
