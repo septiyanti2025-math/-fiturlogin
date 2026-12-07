@@ -1,0 +1,57 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+    text-align: center;
+    padding: 30px;
+}
+
+.login, .dashboard {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    max-width: 400px;
+    margin: 50px auto;
+    box-shadow: 0 0 10px #ccc;
+}
+
+h1 {
+    color: #b22222;
+}
+
+input {
+    display: block;
+    width: 90%;
+    padding: 12px;
+    margin: 15px auto;
+    border: 1px solid #aaa;
+    border-radius: 7px;
+}
+
+button {
+    padding: 12px 20px;
+    background: #2196F3;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+/* Tombol masuk warna merah */
+.masuk {
+    background: red;
+    width: 95%;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+li {
+    text-align: left;
+    padding: 10px;
+    margin: 5px;
+    background: #eee;
+    border-radius: 5px;
+}
